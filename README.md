@@ -4,6 +4,8 @@ Marketplace pluginów Claude Code od **Neurise** — kompletny warsztat
 marketingowy: audyty reklam, SEO, produkcja treści, generowanie kreacji
 i 245 narzędzi operacyjnych. Sześć rodzin w jednym repo.
 
+**🗺️ [Interaktywna mapa pakietu →](https://neurise-io.github.io/neurise-adseo/)** — co do czego służy, na jednej stronie.
+
 ## Instalacja (Claude Code)
 
 W dowolnej sesji Claude Code:
