@@ -1,0 +1,265 @@
+<title>Neurise AdSEO — mapa pakietu</title>
+<style>
+  :root {
+    --paper: #f4f4f1;
+    --card: #fbfbf9;
+    --ink: #21252b;
+    --muted: #6a7078;
+    --line: #d9d9d3;
+    --accent: #0e6e5c;
+    --hue-pipeline: #21252b;
+    --hue-ads: #a05a1c;
+    --hue-seo: #0e6e5c;
+    --hue-blog: #44518f;
+    --hue-banana: #8a4a6e;
+    --hue-goose: #5c6b2f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #191b1e;
+      --card: #212428;
+      --ink: #e8e7e2;
+      --muted: #969ca4;
+      --line: #34383e;
+      --accent: #3fae95;
+      --hue-pipeline: #e8e7e2;
+      --hue-ads: #d99a55;
+      --hue-seo: #3fae95;
+      --hue-blog: #8f9cd9;
+      --hue-banana: #c98aac;
+      --hue-goose: #a3b566;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #191b1e; --card: #212428; --ink: #e8e7e2; --muted: #969ca4;
+    --line: #34383e; --accent: #3fae95; --hue-pipeline: #e8e7e2;
+    --hue-ads: #d99a55; --hue-seo: #3fae95; --hue-blog: #8f9cd9;
+    --hue-banana: #c98aac; --hue-goose: #a3b566;
+  }
+  :root[data-theme="light"] {
+    --paper: #f4f4f1; --card: #fbfbf9; --ink: #21252b; --muted: #6a7078;
+    --line: #d9d9d3; --accent: #0e6e5c; --hue-pipeline: #21252b;
+    --hue-ads: #a05a1c; --hue-seo: #0e6e5c; --hue-blog: #44518f;
+    --hue-banana: #8a4a6e; --hue-goose: #5c6b2f;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--paper); color: var(--ink);
+    font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    margin: 0; padding: 48px 24px 80px; line-height: 1.5;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; }
+
+  header { margin-bottom: 40px; }
+  .eyebrow {
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin-bottom: 8px;
+  }
+  h1 {
+    font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+    font-size: clamp(28px, 5vw, 44px); font-weight: 750; margin: 0 0 10px;
+    letter-spacing: -0.02em; text-wrap: balance;
+  }
+  .lede { color: var(--muted); max-width: 62ch; margin: 0; }
+
+  h2 {
+    font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--muted); font-weight: 650; margin: 48px 0 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  /* pipeline */
+  .pipeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; overflow-x: auto; }
+  .stage {
+    background: var(--card); border: 1px solid var(--line); padding: 18px 16px;
+    position: relative; min-width: 170px;
+  }
+  .stage + .stage { border-left: none; }
+  .stage .num {
+    font-variant-numeric: tabular-nums; font-size: 12px; color: var(--muted);
+    font-weight: 600; letter-spacing: 0.08em;
+  }
+  .stage .name { font-weight: 700; font-size: 17px; margin: 2px 0 6px; }
+  .stage .tool { font-size: 13px; color: var(--accent); font-weight: 600; }
+  .stage .what { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .stage::after {
+    content: "→"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%);
+    background: var(--paper); color: var(--muted); z-index: 2; font-size: 15px; padding: 2px 0;
+  }
+  .stage:last-child::after { content: none; }
+  @media (max-width: 720px) {
+    .pipeline { grid-template-columns: 1fr 1fr; }
+    .stage::after { content: none; }
+  }
+
+  /* families */
+  .families { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .family {
+    background: var(--card); border: 1px solid var(--line); padding: 20px;
+    border-top: 3px solid var(--fam, var(--line));
+  }
+  .family .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .family .name { font-weight: 750; font-size: 18px; color: var(--fam, var(--ink)); }
+  .family .count {
+    font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .family .job { font-size: 14px; margin: 8px 0 10px; }
+  .family .use { font-size: 13px; color: var(--muted); margin: 0; }
+  .family .use b { color: var(--ink); font-weight: 600; }
+  .family code {
+    font-family: "Cascadia Code", Consolas, monospace; font-size: 12px;
+    background: color-mix(in srgb, var(--fam, var(--ink)) 9%, transparent);
+    padding: 1px 5px; border-radius: 3px;
+  }
+
+  /* goose categories */
+  .cats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cat {
+    border: 1px solid var(--line); background: var(--card); padding: 6px 12px;
+    font-size: 13px; display: inline-flex; gap: 8px; align-items: baseline;
+  }
+  .cat b { font-weight: 650; }
+  .cat span { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+
+  .footer-note { margin-top: 44px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+  .footer-note code { font-family: Consolas, monospace; font-size: 12px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Neurise · marketplace pluginów Claude Code · v2.0</div>
+    <h1>Neurise AdSEO — mapa pakietu</h1>
+    <p class="lede">Jeden marketplace, sześć rodzin. Rdzeń to pipeline marketingowy
+    (research → copy → media → publikacja); wokół niego cztery wyspecjalizowane
+    rodziny audytowo-produkcyjne i skrzynka narzędziowa 245 skilli operacyjnych.</p>
+  </header>
+
+  <h2>Rdzeń: pipeline (plugin neurise-adseo)</h2>
+  <div class="pipeline">
+    <div class="stage">
+      <div class="num">ETAP 1</div>
+      <div class="name">Research</div>
+      <div class="tool">skill: agent-reach</div>
+      <div class="what">Co ludzie naprawdę mówią — X, Reddit, Instagram, LinkedIn, YouTube, RSS (14 kanałów)</div>
+    </div>
+    <div class="stage">
+      <div class="num">ETAP 2</div>
+      <div class="name">Strategia + copy</div>
+      <div class="tool">56 agentów</div>
+      <div class="what">Specjalista per platforma: Twitter Engager, LinkedIn Content Creator, Instagram Curator…</div>
+    </div>
+    <div class="stage">
+      <div class="num">ETAP 3</div>
+      <div class="name">Media</div>
+      <div class="tool">neurise-banana / Higgsfield</div>
+      <div class="what">Grafiki i wideo z briefu etapu 2</div>
+    </div>
+    <div class="stage">
+      <div class="num">ETAP 4</div>
+      <div class="name">Publikacja</div>
+      <div class="tool">skill: postiz</div>
+      <div class="what">Drafty i harmonogram na 28+ platform (lokalny Docker)</div>
+    </div>
+  </div>
+  <p style="font-size:13px; color:var(--muted); margin-top:10px;">
+    Całość odpala jedna komenda: <code style="font-family:Consolas,monospace; font-size:12px;">/growth-pipeline &lt;temat&gt;</code>
+    — zawsze kończy na draftach, nigdy nie publikuje sama.
+  </p>
+
+  <h2>Rodziny specjalistyczne (plugins/)</h2>
+  <div class="families">
+    <div class="family" style="--fam: var(--hue-ads);">
+      <div class="head">
+        <span class="name">neurise-ads</span>
+        <span class="count">10 agentów · 23 skille</span>
+      </div>
+      <p class="job">Audyt i optymalizacja płatnych kampanii — 250+ checków, 8 platform (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon).</p>
+      <p class="use"><b>Używasz gdy:</b> „przeaudytuj moje kampanie", „gdzie przepalam budżet", planowanie mediów, testy A/B, matematyka PPC. Start: <code>/ads-audit</code></p>
+    </div>
+
+    <div class="family" style="--fam: var(--hue-seo);">
+      <div class="head">
+        <span class="name">neurise-seo</span>
+        <span class="count">20 agentów · 33 skille · opisy PL</span>
+      </div>
+      <p class="job">Pełne SEO: techniczne, treści (E-E-A-T), schema, Core Web Vitals, lokalne, backlinki, AI/GEO (widoczność w ChatGPT/Perplexity).</p>
+      <p class="use"><b>Używasz gdy:</b> „audyt strony", „czemu nie rankuję", sitemapy, klastry słów kluczowych, monitoring regresji. Start: <code>/seo-audit</code></p>
+    </div>
+
+    <div class="family" style="--fam: var(--hue-blog);">
+      <div class="head">
+        <span class="name">neurise-blog</span>
+        <span class="count">5 agentów · 30 skilli</span>
+      </div>
+      <p class="job">Produkcja treści długich: framework FLOW, klastry tematyczne, publikacja wielojęzyczna, integracje Google API, detekcja „AI slop".</p>
+      <p class="use"><b>Używasz gdy:</b> piszesz blog pod Google i cytowania AI, planujesz content hub-and-spoke, tłumaczysz treści.</p>
+    </div>
+
+    <div class="family" style="--fam: var(--hue-banana);">
+      <div class="head">
+        <span class="name">neurise-banana</span>
+        <span class="count">1 agent · 1 skill</span>
+      </div>
+      <p class="job">Generowanie obrazów (dyrektor kreatywny na Gemini Nano Banana) — kreacje reklamowe, OG images, packshoty.</p>
+      <p class="use"><b>Używasz gdy:</b> etap Media pipeline'u, wizualizacje dla neurise-ads (<code>/ads-generate</code>) i neurise-seo (obrazy OG).</p>
+    </div>
+
+    <div class="family" style="--fam: var(--hue-goose);">
+      <div class="head">
+        <span class="name">neuRysiek-skills</span>
+        <span class="count">245 skilli · 13 kategorii</span>
+      </div>
+      <p class="job">Skrzynka operacyjna GooseWorks: pojedyncze, wąskie narzędzia — scrapery, generatory leadów, buildery kampanii, monitory.</p>
+      <p class="use"><b>Używasz gdy:</b> potrzebujesz konkretnego narzędzia do jednego zadania („znajdź leady", „zbadaj konkurencję", „wygeneruj wideo UGC").</p>
+    </div>
+
+    <div class="family" style="--fam: var(--hue-pipeline);">
+      <div class="head">
+        <span class="name">neurise-adseo (rdzeń)</span>
+        <span class="count">56 agentów · 3 skille · 1 komenda</span>
+      </div>
+      <p class="job">Orkiestracja + agenci marketingowi (social per platforma, paid media, design, PR, e-mail) + infrastruktura: Postiz w Dockerze, instalatory, modal na stronę.</p>
+      <p class="use"><b>Używasz gdy:</b> kampania od zera do draftów. Konfiguracja marki: <code>campaign-config.md</code></p>
+    </div>
+  </div>
+
+  <h2>neuRysiek-skills w środku: 13 kategorii</h2>
+  <div class="cats">
+    <span class="cat"><b>ads</b><span>52</span></span>
+    <span class="cat"><b>lead-generation</b><span>50</span></span>
+    <span class="cat"><b>research-tools</b><span>36</span></span>
+    <span class="cat"><b>design</b><span>15</span></span>
+    <span class="cat"><b>outreach</b><span>15</span></span>
+    <span class="cat"><b>social</b><span>13</span></span>
+    <span class="cat"><b>monitoring</b><span>12</span></span>
+    <span class="cat"><b>seo</b><span>11</span></span>
+    <span class="cat"><b>competitive-intel</b><span>10</span></span>
+    <span class="cat"><b>brand</b><span>8</span></span>
+    <span class="cat"><b>content</b><span>8</span></span>
+    <span class="cat"><b>research</b><span>8</span></span>
+    <span class="cat"><b>sales</b><span>7</span></span>
+  </div>
+
+  <h2>Która rodzina do którego zadania</h2>
+  <div class="families">
+    <div class="family" style="--fam: var(--accent);">
+      <div class="head"><span class="name" style="color:var(--ink); font-size:15px;">Szybka ściąga</span></div>
+      <p class="use" style="line-height:2;">
+        „Zrób kampanię o X" → <b>/growth-pipeline</b><br>
+        „Audyt reklam / budżetu" → <b>neurise-ads</b><br>
+        „Audyt strony / pozycji" → <b>neurise-seo</b><br>
+        „Napisz artykuł / seria blogowa" → <b>neurise-blog</b><br>
+        „Wygeneruj grafikę / kreację" → <b>neurise-banana</b><br>
+        „Znajdź leady / zbadaj konkurencję / scrapuj" → <b>neuRysiek-skills</b>
+      </p>
+    </div>
+  </div>
+
+  <p class="footer-note">
+    Autor pakietu: <b>Neurise</b> (neurise.io) · komponenty źródłowe na licencji MIT z zachowanymi
+    plikami LICENSE · instalacja: <code>install.ps1</code> / <code>install.sh</code>, potem
+    <code>claude plugin install &lt;rodzina&gt;@neurise-adseo</code> · dystrybucja: neurise-adseo.zip (12,2 MB)
+  </p>
+</div>
