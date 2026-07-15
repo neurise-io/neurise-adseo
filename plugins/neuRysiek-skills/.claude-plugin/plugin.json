@@ -1,0 +1,14 @@
+{
+  "name": "neuRysiek-skills",
+  "version": "1.0.0",
+  "description": "GooseWorks skills collection: 245 skills across ads, brand, competitive intel, content, design, lead generation, monitoring, outreach, research, sales, SEO and social. Skills live in nested category dirs (skills/<category>/capabilities/<skill>). Native installer: npx gooseworks install --all.",
+  "author": {
+    "name": "Neurise",
+    "url": "https://neurise.io"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/"
+  ],
+  "homepage": "https://neurise.io"
+}

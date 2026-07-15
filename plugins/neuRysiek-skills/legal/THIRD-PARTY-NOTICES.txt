@@ -1,0 +1,5 @@
+THIRD-PARTY NOTICES
+============================================================
+
+Components in this plugin are licensed under the MIT License by their
+respective original authors. Redistributed by Neurise under that license.

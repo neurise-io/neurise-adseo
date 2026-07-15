@@ -1,0 +1,9 @@
+{
+  "name": "neurise-adseo",
+  "version": "2.0.0",
+  "description": "Kompleksowy pipeline AI marketingu: research (Agent Reach) -> strategia i copy (56 agentów marketingowych) -> media -> publikacja (Postiz). Plugin główny marketplace'u neurise-adseo, który zawiera też neurise-ads, neurise-seo, neurise-blog, neurise-banana i neuRysiek-skills w katalogu plugins/.",
+  "author": {
+    "name": "Neurise",
+    "url": "https://neurise.io"
+  }
+}

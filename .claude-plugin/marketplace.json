@@ -1,0 +1,43 @@
+{
+  "name": "neurise-adseo",
+  "owner": {
+    "name": "Neurise",
+    "url": "https://neurise.io"
+  },
+  "metadata": {
+    "description": "Kompletny pakiet AI marketingu od Neurise: orkiestracja growth-pipeline plus pluginy audytu reklam, SEO, bloga, generowania obrazów i kolekcja skilli GooseWorks.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "neurise-adseo",
+      "source": "./",
+      "description": "Research (Agent Reach) -> copy (56 agentów marketingowych) -> media -> publikacja (Postiz). Warstwa orkiestracji."
+    },
+    {
+      "name": "neurise-ads",
+      "source": "./plugins/neurise-ads",
+      "description": "Audyt i optymalizacja płatnych reklam: 250+ checków na platformach Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon Ads."
+    },
+    {
+      "name": "neurise-seo",
+      "source": "./plugins/neurise-seo",
+      "description": "Analiza SEO: 25 sub-skilli i 18 agentów — techniczne SEO, treści, schema, CWV, lokalne SEO, backlinki, AI/GEO. Wersja z polskimi opisami."
+    },
+    {
+      "name": "neurise-blog",
+      "source": "./plugins/neurise-blog",
+      "description": "Pakiet blogowy: 30 sub-skilli i 5 agentów — framework FLOW, klastry tematyczne, publikacja wielojęzyczna, API Google."
+    },
+    {
+      "name": "neurise-banana",
+      "source": "./plugins/neurise-banana",
+      "description": "Generowanie obrazów AI (dyrektor kreatywny) na modelach Google Gemini Nano Banana."
+    },
+    {
+      "name": "neuRysiek-skills",
+      "source": "./plugins/neuRysiek-skills",
+      "description": "Kolekcja GooseWorks: 245 skilli — reklamy, treści, research, outreach, sprzedaż, SEO, social."
+    }
+  ]
+}
