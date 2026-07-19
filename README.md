@@ -1,3 +1,5 @@
+🇬🇧 [Read in English](README.en.md) · 🇵🇱 Polski (ta strona)
+
 # Neurise AdSEO
 
 Marketplace pluginów Claude Code od **Neurise** — kompletny warsztat
