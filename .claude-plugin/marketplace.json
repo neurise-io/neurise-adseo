@@ -22,12 +22,12 @@
     {
       "name": "neurise-seo",
       "source": "./plugins/neurise-seo",
-      "description": "Analiza SEO: 25 sub-skilli i 18 agentów — techniczne SEO, treści, schema, CWV, lokalne SEO, backlinki, AI/GEO. Wersja z polskimi opisami."
+      "description": "Analiza SEO: 25 sub-skilli i 18 agentów - techniczne SEO, treści, schema, CWV, lokalne SEO, backlinki, AI/GEO. Wersja z polskimi opisami."
     },
     {
       "name": "neurise-blog",
       "source": "./plugins/neurise-blog",
-      "description": "Pakiet blogowy: 30 sub-skilli i 5 agentów — framework FLOW, klastry tematyczne, publikacja wielojęzyczna, API Google."
+      "description": "Pakiet blogowy: 30 sub-skilli i 5 agentów - framework FLOW, klastry tematyczne, publikacja wielojęzyczna, API Google."
     },
     {
       "name": "neurise-banana",
@@ -37,7 +37,12 @@
     {
       "name": "neuRysiek-skills",
       "source": "./plugins/neuRysiek-skills",
-      "description": "Kolekcja GooseWorks: 245 skilli — reklamy, treści, research, outreach, sprzedaż, SEO, social."
+      "description": "Kolekcja GooseWorks: 245 skilli - reklamy, treści, research, outreach, sprzedaż, SEO, social."
+    },
+    {
+      "name": "neurise-web",
+      "source": "./plugins/neurise-web",
+      "description": "Router stacku przeglądarkowego: dobiera narzędzie (browser-harness/CDP, Playwright, Chrome DevTools MCP) do zadania, zna przepisy połączeń i 18 interaction-skills. Działa w sesjach lokalnych i chmurowych."
     }
   ]
 }

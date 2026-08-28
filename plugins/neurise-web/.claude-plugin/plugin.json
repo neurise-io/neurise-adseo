@@ -1,0 +1,20 @@
+{
+  "name": "neurise-web",
+  "version": "1.0.0",
+  "description": "Router stacku przeglądarkowego Neurise: wybiera właściwe narzędzie (browser-harness/Comet, Playwright, Chrome DevTools MCP, claude-in-chrome, OpenCLI) do zadania webowego, zna przepisy połączeń CDP i 18 interaction-skills. Świadomy środowiska: inaczej działa w sesji lokalnej, inaczej w chmurze claude.ai/code.",
+  "author": {
+    "name": "Neurise",
+    "url": "https://neurise.io"
+  },
+  "homepage": "https://neurise.io",
+  "license": "MIT",
+  "keywords": [
+    "browser-automation",
+    "browser-harness",
+    "playwright",
+    "chrome-devtools-mcp",
+    "cdp",
+    "web-audit",
+    "scraping"
+  ]
+}
