@@ -1,7 +1,7 @@
 {
   "name": "neurise-ads",
-  "version": "1.7.0",
-  "description": "Multi-host paid advertising audit & optimization skill conforming to the Agent Skills open standard. Verified on Claude Code; experimental on Codex CLI, Cursor, Windsurf, Gemini CLI, Goose. 250+ checks across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple & Amazon Ads with weighted scoring, parallel agents, 12 industry templates, AI creative generation, PPC math, A/B test design, PDF reports, attribution + server-side tracking deep dives, and a 41-test pytest eval harness.",
+  "version": "2.1.0",
+  "description": "Płatne reklamy w Claude - wersja Neurise. 34 skille i 25 agentów dla Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat i X: audyty oparte na źródłach, plany, kreacje, monitoring, eksperymenty, raporty JSON/PDF i zmiany na koncie tylko po wyraźnej zgodzie.",
   "author": {
     "name": "Neurise",
     "url": "https://neurise.io"
@@ -20,6 +20,10 @@
     "apple-ads",
     "amazon-ads",
     "youtube-ads",
+    "reddit-ads",
+    "pinterest-ads",
+    "snapchat-ads",
+    "x-ads",
     "attribution",
     "server-side-tracking",
     "retail-media",
