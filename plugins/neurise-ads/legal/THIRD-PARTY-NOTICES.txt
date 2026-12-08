@@ -1,9 +1,11 @@
 THIRD-PARTY NOTICES
 ============================================================
 
+neurise-ads is based on claude-ads by Daniel Agrici (https://github.com/AgriciDaniel/claude-ads), used under the MIT License:
+
 MIT License
 
-Copyright (c) 2026 miuoshek
+Copyright (c) 2026 Daniel Agrici (AgriciDaniel)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
